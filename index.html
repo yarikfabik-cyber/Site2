@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кейс дослідження: Професійна освіта</title>
+<style>
+    /* --- Сучасні стилі --- */
+    body {
+        font-family: 'Segoe UI', 'Helvetica Neue', sans-serif; /* Більш сучасний шрифт */
+        margin: 0;
+        background: #f0f2f5; /* Світло-сірий фон для контрасту */
+        color: #333;
+        line-height: 1.6;
+    }
+    header {
+        background: linear-gradient(135deg, #005f73, #0a9396); /* Градієнт замість плоского кольору */
+        color: #fff;
+        padding: 40px 20px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    header h1 { margin: 0; font-size: 2.5em; }
+    
+    /* Навігація */
+    nav {
+        display: flex;
+        justify-content: center;
+        background: #001219;
+        position: sticky; /* Меню прилипає до верху при скролі */
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    nav a {
+        color: #fff;
+        padding: 15px 30px;
+        text-decoration: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.9em;
+        transition: background 0.3s;
+    }
+    nav a:hover {
+        background: #0a9396;
+        color: #fff;
+    }
+
+    /* Секції (Картки) */
+    section {
+        padding: 40px;
+        max-width: 800px;
+        margin: 30px auto; /* Відступи зверху і знизу */
+        background: white;
+        border-radius: 12px; /* Округлені кути */
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Легка тінь */
+        border-left: 5px solid #0a9396; /* Акцентна лінія зліва */
+    }
+    h2 {
+        color: #005f73;
+        margin-top: 0;
+        font-size: 1.8em;
+    }
+    
+    /* Посилання */
+    a.link {
+        color: #ae2012;
+        text-decoration: none;
+        font-weight: bold;
+        border-bottom: 2px solid transparent;
+        transition: border-color 0.3s;
+    }
+    a.link:hover {
+        border-bottom: 2px solid #ae2012;
+    }
+
+    /* Адаптивне відео (щоб не ламалось на телефоні) */
+    .video-container {
+        position: relative;
+        padding-bottom: 56.25%; /* Співвідношення 16:9 */
+        height: 0;
+        overflow: hidden;
+        border-radius: 8px;
+        margin-top: 20px;
+        background: #000;
+    }
+    .video-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+
+    /* Кнопка резервного перегляду */
+    .yt-fallback {
+        display: inline-block;
+        margin-top: 10px;
+        font-size: 0.9em;
+        color: #555;
+        text-decoration: none;
+    }
+    .yt-fallback:hover { text-decoration: underline; color: #d62828; }
+
+    footer {
+        text-align: center; 
+        padding: 30px; 
+        background: #001219; 
+        color: #8d99ae;
+        margin-top: 50px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Кейс дослідження: Професійна освіта</h1>
+    <p>Німеччина, Швейцарія та Австрія – підготовка технічних фахівців</p>
+</header>
+
+<nav>
+    <a href="#germany">Німеччина</a>
+    <a href="#switzerland">Швейцарія</a>
+    <a href="#austria">Австрія</a>
+</nav>
+
+<section id="germany">
+    <h2>Німеччина</h2>
+    <p>Німеччина є батьківщиною <a class="link" href="https://uk.wikipedia.org/wiki/Дуальна_освіта" target="_blank">дуальної освіти (Вікіпедія)</a>. Ця система дозволяє учням здобувати теоретичні знання в школі та практичні навички безпосередньо на виробництві.</p>
+    <p>Огляд німецької моделі (Make it in Germany):</p>
+    
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/sXhBEtt2gMk" allowfullscreen></iframe>
+    </div>
+    <a class="yt-fallback" href="https://www.youtube.com/watch?v=sXhBEtt2gMk" target="_blank">▶ Якщо відео не працює, натисніть тут для перегляду на YouTube</a>
+</section>
+
+<section id="switzerland">
+    <h2>Швейцарія</h2>
+    <p>У Швейцарії система <a class="link" href="https://uk.wikipedia.org/wiki/Освіта_в_Швейцарії" target="_blank">професійної освіти (VET)</a> є вкрай престижною. Вона тісно пов'язана з ринком праці та дозволяє легко переходити до вищої освіти.</p>
+    <p>Як працює швейцарська система (офіційне відео):</p>
+    
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/kbHpCgwv9eY" allowfullscreen></iframe>
+    </div>
+    <a class="yt-fallback" href="https://www.youtube.com/watch?v=kbHpCgwv9eY" target="_blank">▶ Якщо відео не працює, натисніть тут для перегляду на YouTube</a>
+</section>
+
+<section id="austria">
+    <h2>Австрія</h2>
+    <p>Австрійська модель унікальна поєднанням дуального навчання та спеціалізованих технічних коледжів. Детальніше у статті: <a class="link" href="https://uk.wikipedia.org/wiki/Освіта_в_Австрії" target="_blank">Освіта в Австрії</a>.</p>
+    <p>Відеоогляд австрійського підходу (WKO):</p>
+    
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/J72cPhyQWqA" allowfullscreen></iframe>
+    </div>
+    <a class="yt-fallback" href="https://www.youtube.com/watch?v=J72cPhyQWqA" target="_blank">▶ Якщо відео не працює, натисніть тут для перегляду на YouTube</a>
+</section>
+
+<footer>
+    <p>Кейс дослідження підготовки технічних фахівців у Німеччині, Швейцарії та Австрії | © 2025</p>
+</footer>
+
+</body>
+</html>
